@@ -1,0 +1,36 @@
+<template>
+  <Layout />
+</template>
+
+<script setup>
+import Layout from '@/components/Layout.vue'
+</script>
+
+<style lang="scss">
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+</style>
